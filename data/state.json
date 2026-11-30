@@ -5100,7 +5100,7 @@
     "price": 99995.0,
     "compare_at": 99995.0,
     "discount_pct": 0.0,
-    "available": true
+    "available": false
   },
   "10662775521561_52515049439513": {
     "title": "MQ-24DA-3A",
