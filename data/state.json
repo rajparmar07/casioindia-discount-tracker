@@ -2930,7 +2930,7 @@
     "price": 1647.5,
     "compare_at": 3295.0,
     "discount_pct": 50.0,
-    "available": true
+    "available": false
   },
   "9928115192089_50750291050777": {
     "title": "GA-2300-7A",
