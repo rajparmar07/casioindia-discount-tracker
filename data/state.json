@@ -3539,7 +3539,7 @@
     "price": 1747.5,
     "compare_at": 3495.0,
     "discount_pct": 50.0,
-    "available": true
+    "available": false
   },
   "9928160117017_50750538416409": {
     "title": "LTP-1234DD-4A",
@@ -8166,7 +8166,7 @@
     "price": 12995.0,
     "compare_at": 12995.0,
     "discount_pct": 0.0,
-    "available": true
+    "available": false
   },
   "15470055555353_68013954105625": {
     "title": "GMC-2500G-9A",
