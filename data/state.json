@@ -319,7 +319,7 @@
     "price": 3995.0,
     "compare_at": 3995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928145994009_50750493983001": {
     "title": "MTP-1375D-3AV",
@@ -2454,7 +2454,7 @@
     "price": 1895.0,
     "compare_at": 1895.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "10025412198681_51261501243673": {
     "title": "GMA-P2100SA-1A1",
@@ -2629,7 +2629,7 @@
     "price": 2695.0,
     "compare_at": 2695.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928143995161_50750491197721": {
     "title": "LW-204-4A",
