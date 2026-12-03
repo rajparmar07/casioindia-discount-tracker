@@ -1999,7 +1999,7 @@
     "price": 3995.0,
     "compare_at": 3995.0,
     "discount_pct": 0.0,
-    "available": true
+    "available": false
   },
   "9928141472025_50750484316441": {
     "title": "AQ-230GA-5AMQY",
@@ -2454,7 +2454,7 @@
     "price": 1895.0,
     "compare_at": 1895.0,
     "discount_pct": 0.0,
-    "available": true
+    "available": false
   },
   "10025412198681_51261501243673": {
     "title": "GMA-P2100SA-1A1",
@@ -2650,7 +2650,7 @@
     "price": 1195.0,
     "compare_at": 1195.0,
     "discount_pct": 0.0,
-    "available": true
+    "available": false
   },
   "9928139309337_50750463869209": {
     "title": "A500WA-1",
@@ -3182,7 +3182,7 @@
     "price": 4955.0,
     "compare_at": 4955.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "10235353694489_51838289281305": {
     "title": "LTP-SN6KGS-7A",
