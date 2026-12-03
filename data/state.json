@@ -134,16 +134,16 @@
   },
   "10247996506393_51890784436505": {
     "title": "WS-1800-2A",
-    "price": 3595.0,
+    "price": 2876.0,
     "compare_at": 3595.0,
-    "discount_pct": 0.0,
+    "discount_pct": 20.0,
     "available": true
   },
   "10247996571929_51890784502041": {
     "title": "WS-1800-3A",
-    "price": 3595.0,
+    "price": 2876.0,
     "compare_at": 3595.0,
-    "discount_pct": 0.0,
+    "discount_pct": 20.0,
     "available": true
   },
   "10247996670233_51890784600345": {
@@ -309,9 +309,9 @@
   },
   "10175297421593_51572638777625": {
     "title": "EFB-710SG-2A",
-    "price": 15995.0,
+    "price": 14395.5,
     "compare_at": 15995.0,
-    "discount_pct": 0.0,
+    "discount_pct": 10.0,
     "available": true
   },
   "9928144945433_50750492737817": {
@@ -1135,9 +1135,9 @@
   },
   "10175297978649_51572640448793": {
     "title": "LTP-V009D-7",
-    "price": 2995.0,
+    "price": 2396.0,
     "compare_at": 2995.0,
-    "discount_pct": 0.0,
+    "discount_pct": 20.0,
     "available": true
   },
   "9928148680985_50750498832665": {
@@ -1702,9 +1702,9 @@
   },
   "10293141176601_52084355596569": {
     "title": "BMS-300L-5AV",
-    "price": 9995.0,
+    "price": 6996.5,
     "compare_at": 9995.0,
-    "discount_pct": 0.0,
+    "discount_pct": 30.0,
     "available": true
   },
   "10235353956633_51838292984089": {
@@ -1730,9 +1730,9 @@
   },
   "10293140619545_52084353073433": {
     "title": "BMS-100D-1AV",
-    "price": 9995.0,
+    "price": 6996.5,
     "compare_at": 9995.0,
-    "discount_pct": 0.0,
+    "discount_pct": 30.0,
     "available": true
   },
   "10293143044377_52084362150169": {
@@ -1765,9 +1765,9 @@
   },
   "10235354186009_51838293475609": {
     "title": "LTP-SN7YRL-4A",
-    "price": 5295.0,
+    "price": 4236.0,
     "compare_at": 5295.0,
-    "discount_pct": 0.0,
+    "discount_pct": 20.0,
     "available": true
   },
   "10235354284313_51838293606681": {
@@ -1779,9 +1779,9 @@
   },
   "10247994704153_51890782044441": {
     "title": "MTP-B195D-7A",
-    "price": 6995.0,
+    "price": 5596.0,
     "compare_at": 6995.0,
-    "discount_pct": 0.0,
+    "discount_pct": 20.0,
     "available": true
   },
   "9928136163609_50750401446169": {
@@ -2794,9 +2794,9 @@
   },
   "10235354775833_51838294688025": {
     "title": "LTP-SN8YRL-2B",
-    "price": 3795.0,
+    "price": 3036.0,
     "compare_at": 3795.0,
-    "discount_pct": 0.0,
+    "discount_pct": 20.0,
     "available": true
   },
   "9928145207577_50750492999961": {
@@ -2899,9 +2899,9 @@
   },
   "10293140881689_52084353630489": {
     "title": "BMS-300D-1AV",
-    "price": 11495.0,
+    "price": 8046.5,
     "compare_at": 11495.0,
-    "discount_pct": 0.0,
+    "discount_pct": 30.0,
     "available": true
   },
   "9928156578073_50750531666201": {
@@ -4992,9 +4992,9 @@
   },
   "10293140750617_52084353368345": {
     "title": "BMS-100L-1AV",
-    "price": 8995.0,
+    "price": 6296.5,
     "compare_at": 8995.0,
-    "discount_pct": 0.0,
+    "discount_pct": 30.0,
     "available": true
   },
   "9936411689241_50800533438745": {
@@ -5055,9 +5055,9 @@
   },
   "10293140816153_52084353597721": {
     "title": "BMS-100L-5AV",
-    "price": 8995.0,
+    "price": 6296.5,
     "compare_at": 8995.0,
-    "discount_pct": 0.0,
+    "discount_pct": 30.0,
     "available": true
   },
   "10320391700761_52211211206937": {
