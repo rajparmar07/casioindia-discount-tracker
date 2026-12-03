@@ -8362,7 +8362,7 @@
     "price": 29995.0,
     "compare_at": 29995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "15591113457945_68960378126617": {
     "title": "GA-B2100CDF-2A",
