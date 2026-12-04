@@ -2377,7 +2377,7 @@
     "price": 2995.0,
     "compare_at": 2995.0,
     "discount_pct": 0.0,
-    "available": true
+    "available": false
   },
   "10011114144025_51199082889497": {
     "title": "LF-30W-3A",
@@ -3308,7 +3308,7 @@
     "price": 4995.0,
     "compare_at": 4995.0,
     "discount_pct": 0.0,
-    "available": true
+    "available": false
   },
   "9928155431193_50750523277593": {
     "title": "F-91W-1",
@@ -3329,7 +3329,7 @@
     "price": 2995.0,
     "compare_at": 2995.0,
     "discount_pct": 0.0,
-    "available": true
+    "available": false
   },
   "9928142618905_50750486151449": {
     "title": "LA-11WR-5A",
@@ -3602,7 +3602,7 @@
     "price": 2395.0,
     "compare_at": 2395.0,
     "discount_pct": 0.0,
-    "available": true
+    "available": false
   },
   "10679753277721_52739164078361": {
     "title": "MTP-VT06L-1B",
