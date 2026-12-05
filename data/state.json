@@ -2377,7 +2377,7 @@
     "price": 2995.0,
     "compare_at": 2995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "10011114144025_51199082889497": {
     "title": "LF-30W-3A",
@@ -3602,7 +3602,7 @@
     "price": 2395.0,
     "compare_at": 2395.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "10679753277721_52739164078361": {
     "title": "MTP-VT06L-1B",
