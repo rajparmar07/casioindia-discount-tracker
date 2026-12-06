@@ -1481,7 +1481,7 @@
     "price": 3895.0,
     "compare_at": 3895.0,
     "discount_pct": 0.0,
-    "available": true
+    "available": false
   },
   "10235355169049_51838298030361": {
     "title": "MTP-SN8YSG-2B",
