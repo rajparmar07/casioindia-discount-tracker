@@ -1453,7 +1453,7 @@
     "price": 3195.0,
     "compare_at": 3195.0,
     "discount_pct": 0.0,
-    "available": true
+    "available": false
   },
   "10025411772697_51261500817689": {
     "title": "EFR-S108DE-8A",
@@ -4673,7 +4673,7 @@
     "price": 1647.5,
     "compare_at": 3295.0,
     "discount_pct": 50.0,
-    "available": true
+    "available": false
   },
   "10025411576089_51261500391705": {
     "title": "EFR-539DE-3A",
