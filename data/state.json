@@ -655,7 +655,7 @@
     "price": 5995.0,
     "compare_at": 5995.0,
     "discount_pct": 0.0,
-    "available": true
+    "available": false
   },
   "10619830436121_52379054833945": {
     "title": "AQ-240E-4A",
@@ -680,9 +680,9 @@
   },
   "9928141275417_50750484054297": {
     "title": "AQ-230A-4AMQY",
-    "price": 3145.5,
+    "price": 3495.0,
     "compare_at": 3495.0,
-    "discount_pct": 10.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928157364505_50750534123801": {
@@ -2003,9 +2003,9 @@
   },
   "9928141472025_50750484316441": {
     "title": "AQ-230GA-5AMQY",
-    "price": 5395.5,
+    "price": 5995.0,
     "compare_at": 5995.0,
-    "discount_pct": 10.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "10293141766425_52084357071129": {
@@ -2129,9 +2129,9 @@
   },
   "9928143569177_50750490444057": {
     "title": "LA700WE-7A",
-    "price": 2156.0,
+    "price": 2695.0,
     "compare_at": 2695.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "10619830108441_52379054440729": {
@@ -3095,9 +3095,9 @@
   },
   "9928111849753_50750272504089": {
     "title": "GA-1000-1A",
-    "price": 17995.5,
+    "price": 19995.0,
     "compare_at": 19995.0,
-    "discount_pct": 10.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928135704857_50750400626969": {
@@ -7981,9 +7981,9 @@
   },
   "9928124498201_50750357537049": {
     "title": "GMC-B2100D-1A",
-    "price": 41996.5,
+    "price": 59995.0,
     "compare_at": 59995.0,
-    "discount_pct": 30.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928123580697_50750351507737": {
