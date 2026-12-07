@@ -711,7 +711,7 @@
     "price": 3895.0,
     "compare_at": 3895.0,
     "discount_pct": 0.0,
-    "available": true
+    "available": false
   },
   "10025411543321_51261500358937": {
     "title": "A1000G-9",
