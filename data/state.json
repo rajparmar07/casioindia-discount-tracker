@@ -2440,7 +2440,7 @@
     "price": 2695.0,
     "compare_at": 2695.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "10247997325593_51890785354009": {
     "title": "AE-1200WHB-3B",
@@ -4572,9 +4572,9 @@
   },
   "9928162312473_50750543069465": {
     "title": "LTP-VT01GL-9B",
-    "price": 1997.5,
+    "price": 3995.0,
     "compare_at": 3995.0,
-    "discount_pct": 50.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928154906905_50750520951065": {
