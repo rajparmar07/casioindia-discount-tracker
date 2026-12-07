@@ -2636,7 +2636,7 @@
     "price": 2495.0,
     "compare_at": 2495.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928110965017_50750268965145": {
     "title": "G-5600UE-1",
@@ -3704,9 +3704,9 @@
   },
   "9928167555353_50750550999321": {
     "title": "LTP-VT04D-4A",
-    "price": 1847.5,
+    "price": 3695.0,
     "compare_at": 3695.0,
-    "discount_pct": 50.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928144814361_50750492475673": {
