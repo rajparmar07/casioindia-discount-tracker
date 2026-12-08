@@ -925,10 +925,10 @@
   },
   "10011114176793_51199082922265": {
     "title": "LF-30W-8A",
-    "price": 1497.5,
+    "price": 2995.0,
     "compare_at": 2995.0,
-    "discount_pct": 50.0,
-    "available": false
+    "discount_pct": 0.0,
+    "available": true
   },
   "10662774702361_52515047997721": {
     "title": "A140WEG-9A",
