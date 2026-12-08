@@ -2594,7 +2594,7 @@
     "price": 2795.0,
     "compare_at": 2795.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "10025412067609_51261501112601": {
     "title": "GBM-2100A-2B",
