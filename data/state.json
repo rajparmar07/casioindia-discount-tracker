@@ -1415,9 +1415,9 @@
   },
   "9928157888793_50750534713625": {
     "title": "MWD-110H-8BV",
-    "price": 2796.0,
+    "price": 3495.0,
     "compare_at": 3495.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928158609689_50750535893273": {
@@ -1894,7 +1894,7 @@
     "price": 5995.0,
     "compare_at": 5995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928167227673_50750550671641": {
     "title": "LTP-V300D-4A",
@@ -2122,9 +2122,9 @@
   },
   "10011114111257_51199082856729": {
     "title": "LF-30W-2A",
-    "price": 1497.5,
+    "price": 2995.0,
     "compare_at": 2995.0,
-    "discount_pct": 50.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928143569177_50750490444057": {
@@ -3536,10 +3536,10 @@
   },
   "9928168964377_50750553194777": {
     "title": "MTP-VT04L-8E",
-    "price": 1747.5,
+    "price": 3495.0,
     "compare_at": 3495.0,
-    "discount_pct": 50.0,
-    "available": false
+    "discount_pct": 0.0,
+    "available": true
   },
   "9928160117017_50750538416409": {
     "title": "LTP-1234DD-4A",
