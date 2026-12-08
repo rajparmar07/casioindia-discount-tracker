@@ -1499,9 +1499,9 @@
   },
   "9928139211033_50750460494105": {
     "title": "A168XESG-9A",
-    "price": 2796.0,
+    "price": 3495.0,
     "compare_at": 3495.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "10247994835225_51890782175513": {
@@ -3952,7 +3952,7 @@
     "price": 1395.0,
     "compare_at": 1395.0,
     "discount_pct": 0.0,
-    "available": true
+    "available": false
   },
   "10011115290905_51199084134681": {
     "title": "MTP-E735D-1AV",
