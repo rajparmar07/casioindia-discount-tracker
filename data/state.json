@@ -1453,7 +1453,7 @@
     "price": 3195.0,
     "compare_at": 3195.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "10025411772697_51261500817689": {
     "title": "EFR-S108DE-8A",
@@ -6938,9 +6938,9 @@
   },
   "9928162279705_50750543036697": {
     "title": "LTP-VT01GL-7B",
-    "price": 1997.5,
+    "price": 3995.0,
     "compare_at": 3995.0,
-    "discount_pct": 50.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928162705689_50750543495449": {
