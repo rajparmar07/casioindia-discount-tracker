@@ -4306,10 +4306,10 @@
   },
   "9928158707993_50750535991577": {
     "title": "WS-1400H-1AV",
-    "price": 2396.0,
+    "price": 2995.0,
     "compare_at": 2995.0,
-    "discount_pct": 20.0,
-    "available": false
+    "discount_pct": 0.0,
+    "available": true
   },
   "9928147632409_50750497030425": {
     "title": "MTP-VD01BL-1BV",
