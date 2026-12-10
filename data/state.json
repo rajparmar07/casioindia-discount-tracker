@@ -2822,10 +2822,10 @@
   },
   "9928165490969_50750548377881": {
     "title": "EQS-940DB-1BV",
-    "price": 11996.0,
+    "price": 14995.0,
     "compare_at": 14995.0,
-    "discount_pct": 20.0,
-    "available": false
+    "discount_pct": 0.0,
+    "available": true
   },
   "9936414474521_50800544219417": {
     "title": "GA-B2100LUU-5A",
@@ -3053,9 +3053,9 @@
   },
   "9936412508441_50800535994649": {
     "title": "EFR-571DC-1AV",
-    "price": 11515.5,
+    "price": 12795.0,
     "compare_at": 12795.0,
-    "discount_pct": 10.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "10025411608857_51261500522777": {
@@ -3158,9 +3158,9 @@
   },
   "9928150745369_50750502076697": {
     "title": "ECB-2000D-1A",
-    "price": 13596.0,
+    "price": 16995.0,
     "compare_at": 16995.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928143503641_50750490345753": {
@@ -3504,7 +3504,7 @@
     "price": 1295.0,
     "compare_at": 1295.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "10817688764697_53184694976793": {
     "title": "EFS-S660D-1ADF",
@@ -5209,9 +5209,9 @@
   },
   "9928135999769_50750401216793": {
     "title": "GST-S110D-1A",
-    "price": 15996.0,
+    "price": 19995.0,
     "compare_at": 19995.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9936412049689_50800534651161": {
