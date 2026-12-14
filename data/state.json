@@ -57,9 +57,9 @@
   },
   "9936412016921_50800534552857": {
     "title": "EFR-539L-7CV",
-    "price": 8396.0,
+    "price": 10495.0,
     "compare_at": 10495.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9936412344601_50800535535897": {
@@ -71,9 +71,9 @@
   },
   "9936413720857_50800541270297": {
     "title": "EFV-640D-1AV",
-    "price": 7196.0,
+    "price": 8995.0,
     "compare_at": 8995.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "10025412034841_51261501079833": {
@@ -694,9 +694,9 @@
   },
   "9928160608537_50750539989273": {
     "title": "LTP-1302D-1A1V",
-    "price": 3196.0,
+    "price": 3995.0,
     "compare_at": 3995.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928161919257_50750542315801": {
@@ -946,9 +946,9 @@
   },
   "9936411427097_50800532521241": {
     "title": "EFR-526L-7AV",
-    "price": 7015.5,
+    "price": 7795.0,
     "compare_at": 7795.0,
-    "discount_pct": 10.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928149565721_50750500045081": {
@@ -1044,9 +1044,9 @@
   },
   "9928163131673_50750544183577": {
     "title": "MQ-24G-9E",
-    "price": 3196.0,
+    "price": 3995.0,
     "compare_at": 3995.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928147501337_50750496735513": {
@@ -1810,7 +1810,7 @@
     "price": 5995.0,
     "compare_at": 5995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9936412115225_50800534847769": {
     "title": "EFR-552D-2AV",
@@ -1866,7 +1866,7 @@
     "price": 8495.0,
     "compare_at": 8495.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928161034521_50750540972313": {
     "title": "LTP-1302DS-4AV",
@@ -1975,9 +1975,9 @@
   },
   "10011115356441_51199084200217": {
     "title": "MTP-E735D-7AV",
-    "price": 4796.0,
+    "price": 5995.0,
     "compare_at": 5995.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928147337497_50750496375065": {
@@ -1985,7 +1985,7 @@
     "price": 3995.0,
     "compare_at": 3995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9936412442905_50800535765273": {
     "title": "EFR-571DC-2AV",
@@ -2031,10 +2031,10 @@
   },
   "9928156709145_50750531797273": {
     "title": "HDC-700-9AV",
-    "price": 3196.0,
+    "price": 3995.0,
     "compare_at": 3995.0,
-    "discount_pct": 20.0,
-    "available": false
+    "discount_pct": 0.0,
+    "available": true
   },
   "10025411674393_51261500588313": {
     "title": "EFR-S108DE-3A",
@@ -2045,9 +2045,9 @@
   },
   "9928146452761_50750494474521": {
     "title": "MTP-E321D-1AV",
-    "price": 4796.0,
+    "price": 5995.0,
     "compare_at": 5995.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928131576089_50750388928793": {
@@ -2311,10 +2311,10 @@
   },
   "9928161820953_50750542184729": {
     "title": "LTP-V300G-7A",
-    "price": 4495.5,
+    "price": 4995.0,
     "compare_at": 4995.0,
-    "discount_pct": 10.0,
-    "available": false
+    "discount_pct": 0.0,
+    "available": true
   },
   "9928121778457_50750345740569": {
     "title": "GM-2100BB-1A",
@@ -2748,7 +2748,7 @@
     "price": 4995.0,
     "compare_at": 4995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928160182553_50750538613017": {
     "title": "LTP-1234DD-7A",
@@ -3165,9 +3165,9 @@
   },
   "9928143503641_50750490345753": {
     "title": "LA700WE-4A",
-    "price": 2425.5,
+    "price": 2695.0,
     "compare_at": 2695.0,
-    "discount_pct": 10.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928157266201_50750533828889": {
@@ -3322,7 +3322,7 @@
     "price": 2195.0,
     "compare_at": 2195.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928159199513_50750536646937": {
     "title": "WS-1700H-1AV",
@@ -3459,9 +3459,9 @@
   },
   "9928113619225_50750284726553": {
     "title": "GA-2100-7A7",
-    "price": 7356.0,
+    "price": 9195.0,
     "compare_at": 9195.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928145305881_50750493098265": {
@@ -3483,7 +3483,7 @@
     "price": 2195.0,
     "compare_at": 2195.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928166801689_50750550081817": {
     "title": "LTP-V007SG-9E",
@@ -3560,7 +3560,7 @@
     "price": 7995.0,
     "compare_at": 7995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9936413983001_50800542089497": {
     "title": "EFV-640L-2AV",
@@ -4089,9 +4089,9 @@
   },
   "9928144486681_50750492115225": {
     "title": "MDV-107D-3AV",
-    "price": 6396.0,
+    "price": 7995.0,
     "compare_at": 7995.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "10175297585433_51572638941465": {
@@ -4138,9 +4138,9 @@
   },
   "9928145797401_50750493786393": {
     "title": "MTP-1374L-7AV",
-    "price": 4636.0,
+    "price": 5795.0,
     "compare_at": 5795.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928148943129_50750499127577": {
@@ -4201,9 +4201,9 @@
   },
   "10011115258137_51199084101913": {
     "title": "MTP-E735B-7AV",
-    "price": 6396.0,
+    "price": 7995.0,
     "compare_at": 7995.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "15400789803289_67603989102873": {
@@ -4372,7 +4372,7 @@
     "price": 8495.0,
     "compare_at": 8495.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928127283481_50750374773017": {
     "title": "GST-B100-1A",
@@ -4439,9 +4439,9 @@
   },
   "9928115519769_50750292197657": {
     "title": "GA-700-1B",
-    "price": 9265.5,
+    "price": 10295.0,
     "compare_at": 10295.0,
-    "discount_pct": 10.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928126365977_50750372643097": {
@@ -4474,9 +4474,9 @@
   },
   "9928153301273_50750512759065": {
     "title": "AE-1000W-1AV",
-    "price": 2876.0,
+    "price": 3595.0,
     "compare_at": 3595.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928112537881_50750277714201": {
@@ -4495,9 +4495,9 @@
   },
   "9928166899993_50750550278425": {
     "title": "LTP-V007D-2E",
-    "price": 2396.0,
+    "price": 2995.0,
     "compare_at": 2995.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928142520601_50750486053145": {
@@ -4551,9 +4551,9 @@
   },
   "9936412410137_50800535666969": {
     "title": "EFR-571DB-1A1V",
-    "price": 7916.0,
+    "price": 9895.0,
     "compare_at": 9895.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928160313625_50750538907929": {
@@ -4894,9 +4894,9 @@
   },
   "9928169226521_50750554407193": {
     "title": "MWA-300H-1AV",
-    "price": 3964.0,
+    "price": 4955.0,
     "compare_at": 4955.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928128528665_50750378049817": {
@@ -5107,7 +5107,7 @@
     "price": 2995.0,
     "compare_at": 2995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "10247995228441_51890782601497": {
     "title": "GA-B010-3A",
@@ -5174,9 +5174,9 @@
   },
   "9928120533273_50750327554329": {
     "title": "GBX-100NS-1",
-    "price": 11996.0,
+    "price": 14995.0,
     "compare_at": 14995.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "10247994605849_51890781946137": {
@@ -5223,9 +5223,9 @@
   },
   "9928118337817_50750310383897": {
     "title": "GBD-200UU-1",
-    "price": 11695.5,
+    "price": 12995.0,
     "compare_at": 12995.0,
-    "discount_pct": 10.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928150384921_50750501060889": {
@@ -6374,7 +6374,7 @@
     "price": 5995.0,
     "compare_at": 5995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "10011114504473_51199083249945": {
     "title": "MTP-1170N-9AR",
@@ -7533,9 +7533,9 @@
   },
   "9928147370265_50750496407833": {
     "title": "MTP-V300D-7A",
-    "price": 3196.0,
+    "price": 3995.0,
     "compare_at": 3995.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928147075353_50750495850777": {
