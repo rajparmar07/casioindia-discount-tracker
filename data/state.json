@@ -3861,7 +3861,7 @@
     "price": 1695.0,
     "compare_at": 1695.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "10662775718169_52515049636121": {
     "title": "W-738H-1BV",
@@ -4001,7 +4001,7 @@
     "price": 2995.0,
     "compare_at": 2995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928155922713_50750527308057": {
     "title": "F-91WB-7A",
@@ -4502,9 +4502,9 @@
   },
   "9928142520601_50750486053145": {
     "title": "DBC-32-1A",
-    "price": 1756.0,
+    "price": 2195.0,
     "compare_at": 2195.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928167293209_50750550737177": {
