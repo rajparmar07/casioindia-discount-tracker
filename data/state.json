@@ -582,9 +582,9 @@
   },
   "10235354120473_51838293377305": {
     "title": "LTP-SN7YRB-8A",
-    "price": 5395.5,
+    "price": 5995.0,
     "compare_at": 5995.0,
-    "discount_pct": 10.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9936413819161_50800541532441": {
@@ -736,10 +736,10 @@
   },
   "9996117967129_51123918602521": {
     "title": "MTP-SN5YB-1A",
-    "price": 3595.5,
+    "price": 3995.0,
     "compare_at": 3995.0,
-    "discount_pct": 10.0,
-    "available": false
+    "discount_pct": 0.0,
+    "available": true
   },
   "9928164966681_50750547329305": {
     "title": "A1000MCG-9",
@@ -1243,7 +1243,7 @@
     "price": 3995.0,
     "compare_at": 3995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928147730713_50750497194265": {
     "title": "MTP-VD01D-1E2V",
@@ -4204,7 +4204,7 @@
     "price": 7995.0,
     "compare_at": 7995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "15400789803289_67603989102873": {
     "title": "GMA-S2100PR-4ADR",
@@ -5086,7 +5086,7 @@
     "price": 6995.0,
     "compare_at": 6995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "10324495991065_52225293418777": {
     "title": "MTP-B190RGL-9BV",
@@ -6857,7 +6857,7 @@
     "price": 16995.0,
     "compare_at": 16995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928165818649_50750549000473": {
     "title": "GM-2100YMG-9A",
@@ -8208,7 +8208,7 @@
     "price": 9995.0,
     "compare_at": 9995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "15467775230233_67954170691865": {
     "title": "GAC-2500-7A",
