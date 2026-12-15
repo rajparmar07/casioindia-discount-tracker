@@ -2832,7 +2832,7 @@
     "price": 11995.0,
     "compare_at": 11995.0,
     "discount_pct": 0.0,
-    "available": true
+    "available": false
   },
   "10011114635545_51199083479321": {
     "title": "MTP-1302PE-4AV",
