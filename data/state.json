@@ -1040,7 +1040,7 @@
     "price": 1897.5,
     "compare_at": 3795.0,
     "discount_pct": 50.0,
-    "available": false
+    "available": true
   },
   "9928163131673_50750544183577": {
     "title": "MQ-24G-9E",
@@ -4740,10 +4740,10 @@
   },
   "10175297683737_51572639039769": {
     "title": "GMC-B2100Y-1A",
-    "price": 43996.0,
+    "price": 54995.0,
     "compare_at": 54995.0,
-    "discount_pct": 20.0,
-    "available": false
+    "discount_pct": 0.0,
+    "available": true
   },
   "10025412526361_51261501636889": {
     "title": "MTP-1302DA-7A",
@@ -5240,7 +5240,7 @@
     "price": 3995.0,
     "compare_at": 3995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928123285785_50750350098713": {
     "title": "GM-5600UB-1",
