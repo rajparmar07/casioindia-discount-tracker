@@ -1299,7 +1299,7 @@
     "price": 3495.0,
     "compare_at": 3495.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928120992025_50750334861593": {
     "title": "GG-1000-1A",
@@ -2587,7 +2587,7 @@
     "price": 3995.0,
     "compare_at": 3995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928148615449_50750498767129": {
     "title": "MTP-VD01L-1EV",
@@ -3924,7 +3924,7 @@
     "price": 1395.0,
     "compare_at": 1395.0,
     "discount_pct": 0.0,
-    "available": true
+    "available": false
   },
   "9928166637849_50750549885209": {
     "title": "LTP-V007L-7B2",
