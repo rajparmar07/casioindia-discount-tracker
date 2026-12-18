@@ -3455,7 +3455,7 @@
     "price": 1395.0,
     "compare_at": 1395.0,
     "discount_pct": 0.0,
-    "available": true
+    "available": false
   },
   "9928113619225_50750284726553": {
     "title": "GA-2100-7A7",
@@ -3924,7 +3924,7 @@
     "price": 1395.0,
     "compare_at": 1395.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928166637849_50750549885209": {
     "title": "LTP-V007L-7B2",
