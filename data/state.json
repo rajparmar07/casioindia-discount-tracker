@@ -1488,7 +1488,7 @@
     "price": 3995.0,
     "compare_at": 3995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9936413622553_50800540909849": {
     "title": "EFV-540DC-1CV",
@@ -2398,7 +2398,7 @@
     "price": 9995.0,
     "compare_at": 9995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928138424601_50750423531801": {
     "title": "A168WGG-1A",
@@ -3868,7 +3868,7 @@
     "price": 2995.0,
     "compare_at": 2995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "10734112112921_52878497120537": {
     "title": "A1000SP-7",
@@ -3973,7 +3973,7 @@
     "price": 2995.0,
     "compare_at": 2995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "10817838252313_53185318060313": {
     "title": "F-91WF-1ADF",
@@ -5163,7 +5163,7 @@
     "price": 4395.0,
     "compare_at": 4395.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928143733017_50750490706201": {
     "title": "LA700WEG-9A",
@@ -5247,7 +5247,7 @@
     "price": 16995.0,
     "compare_at": 16995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928162148633_50750542905625": {
     "title": "LTP-VT01D-7B",
