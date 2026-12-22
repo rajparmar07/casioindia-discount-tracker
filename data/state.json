@@ -116,7 +116,7 @@
     "price": 9995.0,
     "compare_at": 9995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "10247995654425_51890783027481": {
     "title": "DW-5600RGM-1",
@@ -379,9 +379,9 @@
   },
   "9928145338649_50750493131033": {
     "title": "MTP-1314SG-1AV",
-    "price": 3596.0,
+    "price": 4495.0,
     "compare_at": 4495.0,
-    "discount_pct": 20.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "10662775062809_52515048980761": {
@@ -2622,7 +2622,7 @@
     "price": 8995.0,
     "compare_at": 8995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9936410378521_50800528425241": {
     "title": "A168WA-1W",
@@ -2643,7 +2643,7 @@
     "price": 7995.0,
     "compare_at": 7995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "10247997063449_51890785026329": {
     "title": "MQ-24-7BL",
@@ -3308,7 +3308,7 @@
     "price": 4995.0,
     "compare_at": 4995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928155431193_50750523277593": {
     "title": "F-91W-1",
@@ -3420,7 +3420,7 @@
     "price": 8995.0,
     "compare_at": 8995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9996114886937_51123910344985": {
     "title": "EFR-575D-2A",
@@ -3504,14 +3504,14 @@
     "price": 1295.0,
     "compare_at": 1295.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "10817688764697_53184694976793": {
     "title": "EFS-S660D-1ADF",
     "price": 16995.0,
     "compare_at": 16995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "10011115716889_51199084888345": {
     "title": "W-218H-3BV",
@@ -3896,7 +3896,7 @@
     "price": 2495.0,
     "compare_at": 2495.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928150090009_50750500765977": {
     "title": "MTP-VT01G-9B",
@@ -4106,7 +4106,7 @@
     "price": 7995.0,
     "compare_at": 7995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928120729881_50750334566681": {
     "title": "GD-100-1B",
@@ -4673,7 +4673,7 @@
     "price": 1647.5,
     "compare_at": 3295.0,
     "discount_pct": 50.0,
-    "available": false
+    "available": true
   },
   "10025411576089_51261500391705": {
     "title": "EFR-539DE-3A",
@@ -4820,7 +4820,7 @@
     "price": 3795.0,
     "compare_at": 3795.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "9928168767769_50750552637721": {
     "title": "MTP-VT03D-3B",
