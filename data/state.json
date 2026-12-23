@@ -109,7 +109,7 @@
     "price": 4995.0,
     "compare_at": 4995.0,
     "discount_pct": 0.0,
-    "available": false
+    "available": true
   },
   "10247995195673_51890782568729": {
     "title": "GA-B010-1A1",
@@ -2899,9 +2899,9 @@
   },
   "10293140881689_52084353630489": {
     "title": "BMS-300D-1AV",
-    "price": 8046.5,
+    "price": 11495.0,
     "compare_at": 11495.0,
-    "discount_pct": 30.0,
+    "discount_pct": 0.0,
     "available": true
   },
   "9928156578073_50750531666201": {
@@ -3539,7 +3539,7 @@
     "price": 1747.5,
     "compare_at": 3495.0,
     "discount_pct": 50.0,
-    "available": false
+    "available": true
   },
   "9928160117017_50750538416409": {
     "title": "LTP-1234DD-4A",
