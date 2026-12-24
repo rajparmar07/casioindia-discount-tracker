@@ -8377,5 +8377,12 @@
     "compare_at": 11995.0,
     "discount_pct": 0.0,
     "available": true
+  },
+  "15690844111129_69509095293209": {
+    "title": "GWR-B3000SC-1A",
+    "price": 100000.0,
+    "compare_at": 100000.0,
+    "discount_pct": 0.0,
+    "available": true
   }
 }
