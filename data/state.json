@@ -8384,5 +8384,12 @@
     "compare_at": 100000.0,
     "discount_pct": 0.0,
     "available": true
+  },
+  "15690844078361_69509095260441": {
+    "title": "GBM-2100CXG-9A",
+    "price": 29995.0,
+    "compare_at": 29995.0,
+    "discount_pct": 0.0,
+    "available": true
   }
 }
