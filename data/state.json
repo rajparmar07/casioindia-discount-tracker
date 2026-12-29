@@ -3816,9 +3816,9 @@
   },
   "9928142946585_50750486708505": {
     "title": "LA670WD-1",
-    "price": 2995.0,
+    "price": 2695.5,
     "compare_at": 2995.0,
-    "discount_pct": 0.0,
+    "discount_pct": 10.0,
     "available": true
   },
   "9928143077657_50750486905113": {
@@ -8208,7 +8208,7 @@
     "price": 9995.0,
     "compare_at": 9995.0,
     "discount_pct": 0.0,
-    "available": true
+    "available": false
   },
   "15467775230233_67954170691865": {
     "title": "GAC-2500-7A",
